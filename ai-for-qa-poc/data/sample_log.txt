@@ -1,0 +1,8 @@
+[2025-11-19 10:01:23] INFO  TestSuite: LoginTests started
+[2025-11-19 10:01:24] INFO  TestCase: test_valid_login ... PASSED
+[2025-11-19 10:01:25] ERROR TestCase: test_invalid_password ... FAILED
+[2025-11-19 10:01:25] ERROR AssertionError: expected error message 'Senha inválida' but got 'Erro ao autenticar'
+[2025-11-19 10:01:30] INFO  TestCase: test_block_after_5_attempts ... FAILED
+[2025-11-19 10:01:30] ERROR TimeoutError: expected account to be blocked after 5 attempts
+[2025-11-19 10:01:35] INFO  TestCase: test_login_mobile ... PASSED
+[2025-11-19 10:01:40] INFO  TestSuite: LoginTests finished
